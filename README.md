@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 202 | 24 |
+| 204 | 24 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (49)
+- [Uncategorized](#uncategorized) (51)
 - [binary search](#binary-search) (14)
 - [bitmasks](#bitmasks) (9)
 - [brute force](#brute-force) (28)
@@ -92,6 +92,8 @@
 | 2294A | [Domino String](https://codeforces.com/contest/2294/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2294/A%20-%20Domino%20String/solution.cpp) |
 | 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2294/B%20-%20Koshary%20II/solution.cpp) |
 | 2294C | [Double Split Experiment](https://codeforces.com/contest/2294/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2294/C%20-%20Double%20Split%20Experiment/solution.cpp) |
+| 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.cpp) |
+| 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.cpp) |
 
 ### binary search
 
