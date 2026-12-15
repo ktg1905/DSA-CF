@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 220 | 25 |
+| 221 | 25 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (60)
+- [Uncategorized](#uncategorized) (61)
 - [binary search](#binary-search) (14)
 - [bitmasks](#bitmasks) (10)
 - [brute force](#brute-force) (31)
@@ -104,6 +104,7 @@
 | 2295E | [Division Path](https://codeforces.com/contest/2295/problem/E) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2295/E%20-%20Division%20Path/solution.cpp) |
 | 2297A | [Insert a Number](https://codeforces.com/contest/2297/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2297/A%20-%20Insert%20a%20Number/solution.cpp) |
 | 2297B | [Cut by GCD](https://codeforces.com/contest/2297/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2297/B%20-%20Cut%20by%20GCD/solution.cpp) |
+| 2297C | [MEX and XOR](https://codeforces.com/contest/2297/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2297/C%20-%20MEX%20and%20XOR/solution.cpp) |
 
 ### binary search
 
