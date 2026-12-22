@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 225 | 25 |
+| 226 | 25 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (65)
+- [Uncategorized](#uncategorized) (66)
 - [binary search](#binary-search) (14)
 - [bitmasks](#bitmasks) (10)
 - [brute force](#brute-force) (31)
@@ -109,6 +109,7 @@
 | 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.cpp) |
 | 2304B | [The Last Piece](https://codeforces.com/contest/2304/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2304/B%20-%20The%20Last%20Piece/solution.cpp) |
 | 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.cpp) |
+| 2304D | [Ooowl](https://codeforces.com/contest/2304/problem/D) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2304/D%20-%20Ooowl/solution.cpp) |
 
 ### binary search
 
