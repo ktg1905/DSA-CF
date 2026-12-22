@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 227 | 25 |
+| 228 | 25 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (67)
+- [Uncategorized](#uncategorized) (68)
 - [binary search](#binary-search) (14)
 - [bitmasks](#bitmasks) (10)
 - [brute force](#brute-force) (31)
@@ -111,6 +111,7 @@
 | 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.cpp) |
 | 2304D | [Ooowl](https://codeforces.com/contest/2304/problem/D) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2304/D%20-%20Ooowl/solution.cpp) |
 | 2304E | [One-Step Shuffle](https://codeforces.com/contest/2304/problem/E) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2304/E%20-%20One-Step%20Shuffle/solution.cpp) |
+| 2304F1 | [Monkey on Trees (Easy Version)](https://codeforces.com/contest/2304/problem/F1) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2304/F1%20-%20Monkey%20on%20Trees%20(Easy%20Version)/solution.cpp) |
 
 ### binary search
 
