@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 223 | 25 |
+| 224 | 25 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (63)
+- [Uncategorized](#uncategorized) (64)
 - [binary search](#binary-search) (14)
 - [bitmasks](#bitmasks) (10)
 - [brute force](#brute-force) (31)
@@ -107,6 +107,7 @@
 | 2297C | [MEX and XOR](https://codeforces.com/contest/2297/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2297/C%20-%20MEX%20and%20XOR/solution.cpp) |
 | 2297D1 | [Add and Protect (easy version)](https://codeforces.com/contest/2297/problem/D1) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2297/D1%20-%20Add%20and%20Protect%20(easy%20version)/solution.cpp) |
 | 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.cpp) |
+| 2304B | [The Last Piece](https://codeforces.com/contest/2304/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2304/B%20-%20The%20Last%20Piece/solution.cpp) |
 
 ### binary search
 
