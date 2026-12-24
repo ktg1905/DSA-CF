@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 230 | 25 |
+| 231 | 25 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (70)
+- [Uncategorized](#uncategorized) (71)
 - [binary search](#binary-search) (14)
 - [bitmasks](#bitmasks) (10)
 - [brute force](#brute-force) (31)
@@ -114,6 +114,7 @@
 | 2304F1 | [Monkey on Trees (Easy Version)](https://codeforces.com/contest/2304/problem/F1) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2304/F1%20-%20Monkey%20on%20Trees%20(Easy%20Version)/solution.cpp) |
 | 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.cpp) |
 | 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.cpp) |
+| 2305C | [Who Clapped?](https://codeforces.com/contest/2305/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2305/C%20-%20Who%20Clapped%3F/solution.cpp) |
 
 ### binary search
 
