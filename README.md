@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 233 | 25 |
+| 234 | 25 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (73)
+- [Uncategorized](#uncategorized) (74)
 - [binary search](#binary-search) (14)
 - [bitmasks](#bitmasks) (10)
 - [brute force](#brute-force) (31)
@@ -117,6 +117,7 @@
 | 2305C | [Who Clapped?](https://codeforces.com/contest/2305/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2305/C%20-%20Who%20Clapped%3F/solution.cpp) |
 | 2305D | [Separate Lily Pads](https://codeforces.com/contest/2305/problem/D) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2305/D%20-%20Separate%20Lily%20Pads/solution.cpp) |
 | 2305E | [No Trace](https://codeforces.com/contest/2305/problem/E) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2305/E%20-%20No%20Trace/solution.cpp) |
+| 2305F | [Tour Guides](https://codeforces.com/contest/2305/problem/F) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2305/F%20-%20Tour%20Guides/solution.cpp) |
 
 ### binary search
 
