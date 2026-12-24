@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 228 | 25 |
+| 229 | 25 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (68)
+- [Uncategorized](#uncategorized) (69)
 - [binary search](#binary-search) (14)
 - [bitmasks](#bitmasks) (10)
 - [brute force](#brute-force) (31)
@@ -112,6 +112,7 @@
 | 2304D | [Ooowl](https://codeforces.com/contest/2304/problem/D) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2304/D%20-%20Ooowl/solution.cpp) |
 | 2304E | [One-Step Shuffle](https://codeforces.com/contest/2304/problem/E) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2304/E%20-%20One-Step%20Shuffle/solution.cpp) |
 | 2304F1 | [Monkey on Trees (Easy Version)](https://codeforces.com/contest/2304/problem/F1) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2304/F1%20-%20Monkey%20on%20Trees%20(Easy%20Version)/solution.cpp) |
+| 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.cpp) |
 
 ### binary search
 
