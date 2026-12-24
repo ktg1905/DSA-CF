@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 229 | 25 |
+| 230 | 25 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (69)
+- [Uncategorized](#uncategorized) (70)
 - [binary search](#binary-search) (14)
 - [bitmasks](#bitmasks) (10)
 - [brute force](#brute-force) (31)
@@ -113,6 +113,7 @@
 | 2304E | [One-Step Shuffle](https://codeforces.com/contest/2304/problem/E) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2304/E%20-%20One-Step%20Shuffle/solution.cpp) |
 | 2304F1 | [Monkey on Trees (Easy Version)](https://codeforces.com/contest/2304/problem/F1) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2304/F1%20-%20Monkey%20on%20Trees%20(Easy%20Version)/solution.cpp) |
 | 2305A | [Quiet-Hour Alarm](https://codeforces.com/contest/2305/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2305/A%20-%20Quiet-Hour%20Alarm/solution.cpp) |
+| 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.cpp) |
 
 ### binary search
 
