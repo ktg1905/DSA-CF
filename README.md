@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 242 | 25 |
+| 243 | 25 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (82)
+- [Uncategorized](#uncategorized) (83)
 - [binary search](#binary-search) (14)
 - [bitmasks](#bitmasks) (10)
 - [brute force](#brute-force) (31)
@@ -114,6 +114,7 @@
 | 2301B | [Eating Contest](https://codeforces.com/contest/2301/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2301/B%20-%20Eating%20Contest/solution.cpp) |
 | 2301C | [Learning Bitwise Operations](https://codeforces.com/contest/2301/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2301/C%20-%20Learning%20Bitwise%20Operations/solution.cpp) |
 | 2301D | [Blackboards](https://codeforces.com/contest/2301/problem/D) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2301/D%20-%20Blackboards/solution.cpp) |
+| 2301E | [Mooclear War](https://codeforces.com/contest/2301/problem/E) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2301/E%20-%20Mooclear%20War/solution.cpp) |
 | 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.cpp) |
 | 2304B | [The Last Piece](https://codeforces.com/contest/2304/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2304/B%20-%20The%20Last%20Piece/solution.cpp) |
 | 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/ktg1905/DSA-CF/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.cpp) |
